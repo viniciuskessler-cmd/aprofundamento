@@ -1,1 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Seu Nome</title>
+    <!-- Chama o arquivo CSS dentro do head -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <nav class="cabecalho__menu">
+            <a class="cabecalho__menu__link" href="#inicio">Home</a>
+            <a class="cabecalho__menu__link" href="#sobre">Sobre mim</a>
+        </nav>
+    </header>
+
+    <main id="inicio" class="apresentacao">
+        <section class="apresentacao__conteudo">
+            <h1 class="apresentacao__conteudo__titulo">
+                Desenvolvimento Web na prática 
+                <strong class="titulo-destaque">com HTML, CSS e JavaScript!</strong>
+            </h1>
+            <p id="texto-apresentacao" class="apresentacao__conteudo__texto">
+                Olá! Sou <strong>Seu Nome</strong>, estudante de programação. Este projeto faz parte do meu portfólio digital desenvolvido com base nos estudos da Alura.
+            </p>
+            
+            <!-- Botão interativo controlado pelo script.js -->
+            <button id="botao-tema" class="apresentacao__botao">Alternar Tema (Claro/Escuro)</button>
+
+            <div class="apresentacao__links">
+                <h2 class="apresentacao__links__subtitulo">Acesse minhas redes:</h2>
+                <a class="apresentacao__links__navegacao" href="https://github.com" target="_blank">GitHub</a>
+                <a class="apresentacao__links__navegacao" href="https://linkedin.com" target="_blank">LinkedIn</a>
+            </div>
+        </section>
+
+        <img class="apresentacao__imagem" src="https://placehold.co" alt="Foto de perfil">
+    </main>
+
+    <footer class="rodape">
+        <p>Desenvolvido por Seu Nome — 2º Trimestre.</p>
+    </footer>
+
+    <!-- Chama o arquivo JavaScript no final do body -->
+    <script src="script.js"></script>
+</body>
+</html>
 
